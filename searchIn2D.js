@@ -12,7 +12,7 @@ var searchMatrix = function(matrix, target) {
         if(matrix[r][c] === target) {
             return true;
         } else if (target > matrix[r][c]) {
-            // move towards left
+            // move towards right
             c++;
         } else {
             r--
